@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Neumorphic Light Shadows */
+  .neu-flat-light {
+    background: #e9f0f8;
+    box-shadow: 12px 12px 24px #cbd5e1, -12px -12px 24px #ffffff;
+  }
+  
+  .neu-plate-light {
+    background: linear-gradient(145deg, #f0f6ff, #e3ecf7);
+    box-shadow: 10px 10px 20px #cbd6e2, -10px -10px 20px #ffffff;
+  }
+
+  .neu-input-light {
+    background: #eef4fb;
+    box-shadow: 6px 6px 14px #d1dbe6, -6px -6px 14px #ffffff;
+  }
+
+  .neu-input-focus-light {
+    box-shadow: inset 3px 3px 6px #cbd5e1, inset -3px -3px 6px #ffffff, 0 0 0 2px #3b82f6;
+  }
+
+  .neu-btn-light {
+    background: #edf3fa;
+    box-shadow: 6px 6px 14px #cbd6e2, -6px -6px 14px #ffffff;
+  }
+
+  .neu-btn-light:hover {
+    box-shadow: 8px 8px 18px #cbd6e2, -8px -8px 18px #ffffff;
+  }
+
+  .neu-btn-light:active {
+    box-shadow: inset 3px 3px 6px #cbd6e2, inset -3px -3px 6px #ffffff;
+  }
+
+  /* Neumorphic Dark Shadows */
+  .neu-flat-dark {
+    background: #0f172a;
+    box-shadow: 10px 10px 24px #070b14, -10px -10px 24px #172340;
+  }
+
+  .neu-plate-dark {
+    background: linear-gradient(145deg, #131c33, #0d1424);
+    box-shadow: 10px 10px 20px #080d18, -10px -10px 20px #182440;
+  }
+
+  .neu-input-dark {
+    background: #111a2e;
+    box-shadow: 5px 5px 12px #090e1a, -5px -5px 12px #192642;
+  }
+
+  .neu-btn-dark {
+    background: #11192d;
+    box-shadow: 6px 6px 14px #080d18, -6px -6px 14px #1a2744;
+  }
+
+  .neu-btn-dark:active {
+    box-shadow: inset 3px 3px 6px #080d18, inset -3px -3px 6px #1a2744;
+  }
+}

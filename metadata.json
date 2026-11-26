@@ -1,0 +1,6 @@
+{
+  "name": "Rumah Sakit Anaverse",
+  "description": "Website resmi Rumah Sakit Anaverse - Pelayanan terbaik untuk kesehatan Anda dan keluarga dengan dokter spesialis berpengalaman dan fasilitas modern 24 jam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
